@@ -25,16 +25,6 @@ alt="Profile Views"
 
 ## 🔥 Currently Working On
 
-### 📈 AI STOCK
-
-**AI 기반 개인 맞춤형 투자 의사결정 지원 서비스**
-
-`React` `Next.js` `TypeScript` `Tailwind CSS` `Spring Boot` `MySQL` `Redis` `AWS`
-
-**Role · Frontend Developer**
-
-<br/>
-
 ### 📱 Mobile Development
 
 UMC 11th Mobile 파트에 지원해 Flutter와 Dart를 활용한 모바일 애플리케이션 개발을 공부하고 있습니다.
@@ -157,6 +147,7 @@ UMC 11th Mobile 파트에 지원해 Flutter와 Dart를 활용한 모바일 애�
 | 🎬 **Cinema Memory**               | 개인의 추억을 영화처럼 기록하고 다시 감상하는 웹 서비스 | `Next.js` `TypeScript` `Spring Boot` `MySQL` `Redis` |     [🔗 View](https://github.com/programingA/Cinema-Memory)     |
 | 🌌 **Memory Space**                | 기억과 장소를 연결하여 기록하는 웹 서비스         | `React` `Java` `SQL`                                 |  [🔗 View](https://github.com/programingA/Memory-Space-Project) |
 | 🚗 **Autonomous Driving Mini Car** | Jetson과 Arduino 기반 자율주행 미니카     | `Python` `YOLOv8` `OpenCV` `Arduino`                 | [🔗 View](https://github.com/programingA/IoT_automatic_driving) |
+| 📈 **AI STOCK** | AI 기반 개인 맞춤형 투자 의사결정 지원 서비스     | `React` `Next.js` `TypeScript` `Tailwind CSS` `Spring Boot` `MySQL` `Redis` `AWS`                 | [🔗 View](https://github.com/Stock-Project-DMU) |
 
 <br/>
 
